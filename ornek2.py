@@ -16,9 +16,3 @@ def veri_cekme_orn2():
 if __name__ == '__main__':
     veri_cekme_orn2()
 
-
-
-
-
-    #burada class_ kullanmamızın nedeni pythonda class anahtar kelimesinin bir fonks var olması. python derleyici burada bir class oluşturulmak isteniyor,
-    #gibi düşünüyor ama aslında no.

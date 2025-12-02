@@ -1,5 +1,4 @@
 """
-
 Note: If you're facing issues like "403 Forbidden" try adding a browser user agent like below.
 You can find your user agent online based on device and browser.
 
@@ -25,12 +24,3 @@ if __name__ == '__main__':
     veri_cekme_orn1()
 
 
-
-
-
-
-    # catch the html codes of site
-    # .text attr makes html content to string
-    # html.parser is Python's built-in HTML parser.
-
-    # prints well-formatted HTML
